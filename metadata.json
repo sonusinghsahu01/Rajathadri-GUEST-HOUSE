@@ -1,0 +1,6 @@
+{
+  "name": "Rajathadri Guest House",
+  "description": "Official online room booking website for Rajathadri Guest House, Dharmasthala. Comfortable AC & Non-AC family stays near Shri Kshetra Dharmasthala Temple.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

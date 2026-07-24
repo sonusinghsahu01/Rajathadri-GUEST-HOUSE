@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 250" width="100%" height="100%">
+  <!-- GOPURAM -->
+  <g id="gopuram" fill="#C9A227" stroke="#C9A227" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 125 15 L 125 28 M 122 20 L 128 20 M 120 24 L 130 24" stroke-width="1.5" />
+    <circle cx="125" cy="13" r="2" />
+    <path d="M 112 28 L 138 28 L 136 38 L 114 38 Z" stroke-width="1" />
+    <rect x="110" y="38" width="30" height="4" rx="0.5" />
+    <path d="M 106 42 L 144 42 L 141 58 L 109 58 Z" stroke-width="1" />
+    <rect x="102" y="58" width="46" height="4" rx="0.5" />
+    <rect x="120" y="62" width="10" height="14" rx="1" fill="#1F3A6D" stroke="#C9A227" stroke-width="1" />
+    <rect x="95" y="76" width="60" height="4" rx="0.5" />
+  </g>
+
+  <!-- ARCH & PILLARS -->
+  <g fill="none" stroke="#C9A227" stroke-linecap="round">
+    <line x1="68" y1="90" x2="68" y2="175" stroke-width="2" />
+    <line x1="182" y1="90" x2="182" y2="175" stroke-width="2" />
+    <path d="M 68 90 C 68 70 85 58 125 58 C 165 58 182 70 182 90" stroke-width="2" />
+    <circle cx="68" cy="85" r="2" fill="#C9A227" />
+    <circle cx="182" cy="85" r="2" fill="#C9A227" />
+  </g>
+
+  <!-- CENTRAL DARK BLUE 'R' -->
+  <g id="r-emblem">
+    <path d="M 88 90 
+             C 82 82 94 80 110 80 
+             L 138 80 
+             C 162 80 178 90 178 108 
+             C 178 124 165 135 148 138 
+             C 160 144 170 155 182 175 
+             C 190 190 198 194 208 192 
+             C 215 188 218 182 212 176 
+             C 202 178 194 172 182 152 
+             L 168 130 
+             L 132 130 
+             L 132 110 
+             C 144 110 156 106 156 94 
+             C 156 86 148 82 130 82 
+             L 116 82 
+             L 116 155 
+             C 116 168 108 178 92 182 
+             C 78 186 68 176 72 162 
+             C 75 152 86 150 90 156 
+             C 95 162 92 170 84 168 
+             C 88 152 98 156 104 165 
+             C 108 172 112 168 112 158 
+             L 112 108 
+             C 100 108 92 98 88 90 Z" 
+          fill="#1F3A6D" />
+
+    <!-- Gold Filigree on 'R' -->
+    <g fill="#C9A227">
+      <path d="M 116 138 C 108 128 122 115 126 108 C 122 118 110 124 116 138 Z" />
+      <path d="M 116 122 C 108 112 120 98 124 92 C 118 102 108 108 116 122 Z" />
+      <path d="M 116 106 C 108 98 120 84 124 78 C 118 88 110 94 116 106 Z" />
+      <path d="M 94 174 C 84 180 72 174 80 162 C 86 154 98 162 104 168 C 98 166 90 162 86 167 Z" />
+    </g>
+  </g>
+</svg>
